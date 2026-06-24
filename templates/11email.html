@@ -1,291 +1,85 @@
 <!DOCTYPE html>
-<html lang="PT-br">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../static/styles.css">
-    <title>Evolução da Internet — Primeiro E-mail</title>
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23000d1a' stroke='%2300aaff' stroke-width='2'/%3E%3Cellipse cx='32' cy='32' rx='15' ry='30' fill='none' stroke='%2300aaff' stroke-width='1' opacity='0.6'/%3E%3Cellipse cx='32' cy='32' rx='30' ry='10' fill='none' stroke='%2300aaff' stroke-width='1' opacity='0.6'/%3E%3Cline x1='32' y1='2' x2='32' y2='62' stroke='%2300aaff' stroke-width='1' opacity='0.4'/%3E%3Ccircle cx='20' cy='20' r='2.5' fill='%2300aaff'/%3E%3Ccircle cx='44' cy='18' r='2.5' fill='%2300aaff'/%3E%3Ccircle cx='14' cy='38' r='2.5' fill='%2300aaff'/%3E%3Ccircle cx='48' cy='42' r='2.5' fill='%2300aaff'/%3E%3Ccircle cx='32' cy='12' r='2.5' fill='%23ffffff'/%3E%3Cline x1='20' y1='20' x2='44' y2='18' stroke='%2300aaff' stroke-width='1' opacity='0.8'/%3E%3Cline x1='20' y1='20' x2='14' y2='38' stroke='%2300aaff' stroke-width='1' opacity='0.8'/%3E%3Cline x1='44' y1='18' x2='48' y2='42' stroke='%2300aaff' stroke-width='1' opacity='0.8'/%3E%3Cline x1='14' y1='38' x2='48' y2='42' stroke='%2300aaff' stroke-width='1' opacity='0.8'/%3E%3Cline x1='32' y1='12' x2='44' y2='18' stroke='%2300aaff' stroke-width='1' opacity='0.8'/%3E%3Cline x1='32' y1='12' x2='20' y2='20' stroke='%2300aaff' stroke-width='1' opacity='0.8'/%3E%3C/svg%3E">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../static/styles.css">
+  <title>Evolução da Internet — Primeiro E-mail</title>
 </head>
 <body>
 
-    <canvas id="matrix"></canvas>
-    <canvas id="particles-canvas"></canvas>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="01main.html">Início</a></li>
+        <li class="dropdown">
+          <a href="#">Linha do Tempo ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="02arpanet.html">1969 — ARPANET</a></li>
+            <li><a href="11email.html">1971 — Primeiro E-mail</a></li>
+            <li><a href="03tcpip.html">1983 — TCP/IP</a></li>
+            <li><a href="04www.html">1991 — World Wide Web</a></li>
+            <li><a href="05navegadores.html">1993 — Navegadores</a></li>
+            <li><a href="12google.html">1998 — Google & Busca</a></li>
+            <li><a href="06web20.html">2004 — Web 2.0</a></li>
+            <li><a href="07eramobile.html">2007 — Era Mobile</a></li>
+            <li><a href="08web3.0.html">2020 — Web 3.0</a></li>
+            <li><a href="09IA.html">2023+ — Inteligência Artificial</a></li>
+            <li><a href="10rate.html">Velocidade da Internet</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+  </header>
 
-    <header class="cabecalho">
-        <ul class="cabecalho_conteudo">
-            <li class="cabecalho_conteudo_item"><a href="01main.html">Início</a></li>
-            <li class="cabecalho_conteudo_item cabecalho_dropdown">
-                <a href="#">Linha do Tempo ▾</a>
-                <ul class="dropdown__menu">
-                    <li><a href="02arpanet.html">1969 — ARPANET</a></li>
-                    <li><a href="11email.html">1971 — Primeiro E-mail</a></li>
-                    <li><a href="03tcpip.html">1983 — TCP/IP</a></li>
-                    <li><a href="04www.html">1991 — World Wide Web</a></li>
-                    <li><a href="05navegadores.html">1993 — Era dos Navegadores</a></li>
-                    <li><a href="12google.html">1998 — Google & Busca</a></li>
-                    <li><a href="06web20.html">2004 — Web 2.0</a></li>
-                    <li><a href="07eramobile.html">2007 — Era Mobile</a></li>
-                    <li><a href="08web3.0.html">2020 — Web 3.0</a></li>
-                    <li><a href="09IA.html">2023+ — Inteligência Artificial</a></li>
-                    <li><a href="10rate.html">Avalie Meu Site!</a></li>
-                </ul>
-            </li>
-        </ul>
-    </header>
+  <main>
+    <section>
+      <h1>@ — O Primeiro E-mail da História</h1>
+      <p><em>"1971 · Ray Tomlinson enviou a primeira mensagem e escolheu o @ como separador"</em></p>
+      <p>Em 1971, o engenheiro Ray Tomlinson enviou a primeira mensagem de e-mail da história entre dois computadores lado a lado. Ele também foi o responsável por escolher o símbolo @ para separar o nome do usuário do nome do servidor — um marco que definiu a comunicação digital para sempre.</p>
+    </section>
 
-    <div class="timeline-horizontal-wrapper">
-        <div class="timeline-horizontal" id="timelineHorizontal">
-            <a href="02arpanet.html" class="th-node" data-era="0" data-year="1969" data-name="ARPANET">
-                <span class="th-node-dot"></span>
-                <span class="th-node-year">1969</span>
-                <span class="th-node-name">ARPANET</span>
-            </a>
-            <a href="11email.html" class="th-node" data-era="1" data-year="1971" data-name="E-mail">
-                <span class="th-node-dot"></span>
-                <span class="th-node-year">1971</span>
-                <span class="th-node-name">E-mail</span>
-            </a>
-            <a href="03tcpip.html" class="th-node" data-era="2" data-year="1983" data-name="TCP/IP">
-                <span class="th-node-dot"></span>
-                <span class="th-node-year">1983</span>
-                <span class="th-node-name">TCP/IP</span>
-            </a>
-            <a href="04www.html" class="th-node" data-era="3" data-year="1991" data-name="WWW">
-                <span class="th-node-dot"></span>
-                <span class="th-node-year">1991</span>
-                <span class="th-node-name">WWW</span>
-            </a>
-            <a href="05navegadores.html" class="th-node" data-era="4" data-year="1993" data-name="Navegadores">
-                <span class="th-node-dot"></span>
-                <span class="th-node-year">1993</span>
-                <span class="th-node-name">Navegadores</span>
-            </a>
-            <a href="12google.html" class="th-node" data-era="5" data-year="1998" data-name="Google">
-                <span class="th-node-dot"></span>
-                <span class="th-node-year">1998</span>
-                <span class="th-node-name">Google</span>
-            </a>
-            <a href="06web20.html" class="th-node" data-era="6" data-year="2004" data-name="Web 2.0">
-                <span class="th-node-dot"></span>
-                <span class="th-node-year">2004</span>
-                <span class="th-node-name">Web 2.0</span>
-            </a>
-            <a href="07eramobile.html" class="th-node" data-era="7" data-year="2007" data-name="Mobile">
-                <span class="th-node-dot"></span>
-                <span class="th-node-year">2007</span>
-                <span class="th-node-name">Mobile</span>
-            </a>
-            <a href="08web3.0.html" class="th-node" data-era="8" data-year="2020" data-name="Web 3.0">
-                <span class="th-node-dot"></span>
-                <span class="th-node-year">2020</span>
-                <span class="th-node-name">Web 3.0</span>
-            </a>
-            <a href="09IA.html" class="th-node" data-era="9" data-year="2023" data-name="IA">
-                <span class="th-node-dot"></span>
-                <span class="th-node-year">2023</span>
-                <span class="th-node-name">IA</span>
-            </a>
-        </div>
-        <div class="th-progress" id="thProgress"></div>
-    </div>
+    <section>
+      <h2>Quem foi Ray Tomlinson?</h2>
+      <p>Ray Tomlinson era um programador da Bolt, Beranek and Newman (BBN), a empresa contratada para construir a ARPANET. Em 1971, ele adaptou o programa SNDMSG para enviar mensagens entre computadores diferentes na rede — algo que nunca havia sido feito antes. A primeira mensagem de teste foi algo trivial como "QWERTYUIOP" ou "Testing 1-2-3". O próprio Tomlinson não se lembrava exatamente.</p>
+    </section>
 
-    <main class="conteudo">
+    <section>
+      <h2>Por que o @?</h2>
+      <p>Tomlinson precisava de um símbolo que não aparecesse em nomes próprios para separar o destinatário do local. Olhou para o teclado e escolheu o @ — "at" em inglês, significando "usuário em tal servidor". O símbolo, que até então era usado apenas em contextos comerciais e contábeis, tornou-se o ícone universal da era digital.</p>
+    </section>
 
-        <div class="conteudo__container__secao1">
-            <h1 class="conteudo__titulo">@ — O Primeiro E-mail da História</h1>
-            <h3 class="conteudo__subtitulo"><i>"1971 · Ray Tomlinson enviou a primeira mensagem e escolheu o @ como separador"</i></h3>
-            <p class="conteudo__paragrafo">Em 1971, o engenheiro Ray Tomlinson enviou a primeira mensagem de e-mail da história entre dois computadores lado a lado. Ele também foi o responsável por escolher o símbolo @ para separar o nome do usuário do nome do servidor — um marco que definiu a comunicação digital para sempre.</p>
-        </div>
+    <section>
+      <h2>Evolução do E-mail</h2>
+      <ul>
+        <li><strong>1971</strong> — Primeiro e-mail enviado por Ray Tomlinson na ARPANET</li>
+        <li><strong>1982</strong> — Padrão SMTP definido (Simple Mail Transfer Protocol)</li>
+        <li><strong>1993</strong> — AOL e provedores populares levam e-mail ao grande público</li>
+        <li><strong>1996</strong> — Hotmail lança e-mail gratuito baseado na web</li>
+        <li><strong>2004</strong> — Gmail revoluciona com 1 GB de armazenamento e busca integrada</li>
+        <li><strong>Hoje</strong> — Mais de 300 bilhões de e-mails são enviados diariamente</li>
+      </ul>
+    </section>
 
-        <div class="conteudo__container__secao2">
-            <div class="conteudo__texto">
-                <h2 class="conteudo__titulo">Quem foi Ray Tomlinson?</h2>
-                <p class="conteudo__paragrafo">Ray Tomlinson era um programador da Bolt, Beranek and Newman (BBN), a empresa contratada para construir a ARPANET. Em 1971, ele adaptou o programa SNDMSG para enviar mensagens entre computadores diferentes na rede — algo que nunca havia sido feito antes. A primeira mensagem de teste foi algo trivial como "QWERTYUIOP" ou "Testing 1-2-3". O próprio Tomlinson não se lembrava exatamente.</p>
+    <aside>
+      <h3>E-mail no Mundo</h3>
+      <ul>
+        <li>300 bilhões de e-mails são enviados por dia</li>
+        <li>O @ foi escolhido por Tomlinson em 1971</li>
+        <li>Spam representa ~50% de todo o tráfego de e-mail</li>
+        <li>Gmail tem mais de 1,8 bilhão de usuários ativos</li>
+      </ul>
+    </aside>
 
-                <h2 class="conteudo__titulo">Por que o @?</h2>
-                <p class="conteudo__paragrafo">Tomlinson precisava de um símbolo que não aparecesse em nomes próprios para separar o destinatário do local. Olhou para o teclado e escolheu o @ — "at" em inglês, significando "usuário em tal servidor". O símbolo, que até então era usado apenas em contextos comerciais e contábeis, tornou-se o ícone universal da era digital.</p>
-            </div>
-        </div>
+    <section>
+      <h2>Curiosidade</h2>
+      <p>Ray Tomlinson não patenteou o e-mail. Quando perguntado por que, ele respondeu: "Eu estava ocupado demais fazendo outras coisas." Ele faleceu em 2016, mas seu legado vive em cada mensagem que enviamos com @.</p>
+    </section>
+  </main>
 
-        <div class="conteudo__container__secao3">
-            <div class="conteudo__container__secao4">
-                <h2 class="conteudo__titulo">Simulador de Primeiro E-mail</h2>
-                <p style="color: rgba(246,246,246,0.75); text-align: center; margin-bottom: 1rem;">Digite sua mensagem e veja como teria sido enviar o primeiro e-mail em 1971</p>
-                <div class="email-simulator">
-                    <div class="email-header">
-                        <span><strong>De:</strong> tomlinson@bbn</span>
-                        <span><strong>Para:</strong> <input type="text" id="email-to" value="usuario@outro" class="email-input"></span>
-                        <span><strong>Assunto:</strong> <input type="text" id="email-subject" value="Primeira mensagem" class="email-input"></span>
-                    </div>
-                    <textarea id="email-body" class="email-body" rows="4">Digite sua mensagem aqui...</textarea>
-                    <button id="email-send-btn" class="email-btn">📨 Enviar E-mail</button>
-                    <div id="email-output" class="email-output"></div>
-                </div>
-            </div>
-        </div>
-
-    </main>
-
-    <footer>
-        <strong>Copyright &copy; 2026 - Criado por Alexandre e André.</strong>
-    </footer>
-
-    <script>
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach((entry, i) => {
-                if (entry.isIntersecting) {
-                    setTimeout(() => {
-                        entry.target.classList.add('visivel');
-                    }, i * 150);
-                    observer.unobserve(entry.target);
-                }
-            });
-        }, { threshold: 0.2 });
-
-        document.querySelectorAll('.timeline__item').forEach(item => {
-            observer.observe(item);
-        });
-
-        const canvas = document.getElementById('matrix');
-        const ctx = canvas.getContext('2d');
-        canvas.width = window.innerWidth;
-        canvas.height = window.innerHeight;
-        const fontSize = 14;
-        const columns = Math.floor(canvas.width / fontSize);
-        const drops = Array(columns).fill(1);
-
-        function draw() {
-            ctx.fillStyle = 'rgba(0, 0, 0, 0.05)';
-            ctx.fillRect(0, 0, canvas.width, canvas.height);
-            drops.forEach((y, i) => {
-                const char = Math.random() > 0.5 ? '1' : '0';
-                const x = i * fontSize;
-                ctx.fillStyle = Math.random() > 0.95 ? '#ffffff' : '#00aaff';
-                ctx.font = fontSize + 'px monospace';
-                ctx.fillText(char, x, y * fontSize);
-                if (y * fontSize > canvas.height && Math.random() > 0.975) {
-                    drops[i] = 0;
-                }
-                drops[i]++;
-            });
-        }
-        setInterval(draw, 40);
-        window.addEventListener('resize', () => {
-            canvas.width = window.innerWidth;
-            canvas.height = window.innerHeight;
-        });
-
-        document.getElementById('email-send-btn').addEventListener('click', function() {
-            const para = document.getElementById('email-to').value;
-            const assunto = document.getElementById('email-subject').value;
-            const corpo = document.getElementById('email-body').value;
-            const output = document.getElementById('email-output');
-
-            const linhas = [
-                '╔══════════════════════════════════╗',
-                '║   SNDMSG v1.0 — ARPANET         ║',
-                `║   DE: tomlinson@bbn              ║`,
-                `║   PARA: ${para.padEnd(27)}║`,
-                `║   ASSUNTO: ${assunto.padEnd(22)}║`,
-                '╠══════════════════════════════════╣',
-                `║ ${corpo.padEnd(35)}║`,
-                '╚══════════════════════════════════╝',
-                '',
-                '✅ Mensagem transmitida com sucesso!',
-                `📅 ${new Date().toLocaleDateString('pt-BR')} — ${new Date().toLocaleTimeString('pt-BR')}`
-            ];
-
-            output.textContent = linhas.join('\n');
-            output.style.opacity = '0';
-            output.style.display = 'block';
-            setTimeout(() => { output.style.opacity = '1'; }, 50);
-        });
-
-        // ── TIMELINE HORIZONTAL — SCROLL PROGRESSIVO ──
-        const thNodes = document.querySelectorAll('.th-node');
-        const timelineItems = document.querySelectorAll('.timeline__item');
-        const progressBar = document.getElementById('thProgress');
-
-        function updateHorizontalTimeline() {
-            let maxVisible = -1;
-            timelineItems.forEach((item, i) => {
-                const rect = item.getBoundingClientRect();
-                const threshold = window.innerHeight * 0.75;
-                if (rect.top < threshold) {
-                    maxVisible = i;
-                }
-            });
-
-            thNodes.forEach((node, i) => {
-                node.classList.toggle('active', i <= maxVisible);
-            });
-
-            const total = thNodes.length;
-            const pct = total > 1 ? ((maxVisible + 1) / total) * 100 : 0;
-            progressBar.style.width = Math.min(100, Math.max(0, pct)) + '%';
-        }
-
-        window.addEventListener('scroll', updateHorizontalTimeline);
-        window.addEventListener('resize', updateHorizontalTimeline);
-        updateHorizontalTimeline();
-
-        // ── PARTÍCULAS NO CURSOR ──
-        const pCanvas = document.getElementById('particles-canvas');
-        const pCtx = pCanvas.getContext('2d');
-        let pW, pH;
-        let particles = [];
-
-        function resizeParticles() {
-            pW = pCanvas.width = window.innerWidth;
-            pH = pCanvas.height = window.innerHeight;
-        }
-        resizeParticles();
-        window.addEventListener('resize', resizeParticles);
-
-        document.addEventListener('mousemove', (e) => {
-            for (let i = 0; i < 3; i++) {
-                const angle = Math.random() * Math.PI * 2;
-                const speed = 0.5 + Math.random() * 1.5;
-                const life = 30 + Math.random() * 30;
-                particles.push({
-                    x: e.clientX + (Math.random() - 0.5) * 4,
-                    y: e.clientY + (Math.random() - 0.5) * 4,
-                    vx: Math.cos(angle) * speed,
-                    vy: Math.sin(angle) * speed,
-                    life: life,
-                    maxLife: life,
-                    size: 2 + Math.random() * 3,
-                    color: `rgb(0,${Math.round(170 + Math.random() * 85)},255)`
-                });
-            }
-        });
-
-        function animateParticles() {
-            pCtx.clearRect(0, 0, pW, pH);
-            for (let i = particles.length - 1; i >= 0; i--) {
-                const p = particles[i];
-                p.x += p.vx;
-                p.y += p.vy;
-                p.vx *= 0.97;
-                p.vy *= 0.97;
-                p.life--;
-                if (p.life <= 0) {
-                    particles.splice(i, 1);
-                    continue;
-                }
-                const alpha = p.life / p.maxLife;
-                pCtx.beginPath();
-                pCtx.arc(p.x, p.y, p.size * alpha, 0, Math.PI * 2);
-                pCtx.fillStyle = p.color;
-                pCtx.globalAlpha = alpha * 0.6;
-                pCtx.fill();
-                pCtx.globalAlpha = 1;
-            }
-            requestAnimationFrame(animateParticles);
-        }
-        animateParticles();
-    </script>
+  <footer>
+    <p><strong>Copyright &copy; 2026 — Criado por Alexandre e André.</strong></p>
+  </footer>
 
 </body>
 </html>

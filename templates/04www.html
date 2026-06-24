@@ -1,241 +1,96 @@
 <!DOCTYPE html>
-<html lang="PT-br">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../static/styles.css">
-    <title>Evolução da Internet — World Wide Web</title>
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23000d1a' stroke='%2300aaff' stroke-width='2'/%3E%3Cellipse cx='32' cy='32' rx='15' ry='30' fill='none' stroke='%2300aaff' stroke-width='1' opacity='0.6'/%3E%3Cellipse cx='32' cy='32' rx='30' ry='10' fill='none' stroke='%2300aaff' stroke-width='1' opacity='0.6'/%3E%3Cline x1='32' y1='2' x2='32' y2='62' stroke='%2300aaff' stroke-width='1' opacity='0.4'/%3E%3Ccircle cx='20' cy='20' r='2.5' fill='%2300aaff'/%3E%3Ccircle cx='44' cy='18' r='2.5' fill='%2300aaff'/%3E%3Ccircle cx='14' cy='38' r='2.5' fill='%2300aaff'/%3E%3Ccircle cx='48' cy='42' r='2.5' fill='%2300aaff'/%3E%3Ccircle cx='32' cy='12' r='2.5' fill='%23ffffff'/%3E%3Cline x1='20' y1='20' x2='44' y2='18' stroke='%2300aaff' stroke-width='1' opacity='0.8'/%3E%3Cline x1='20' y1='20' x2='14' y2='38' stroke='%2300aaff' stroke-width='1' opacity='0.8'/%3E%3Cline x1='44' y1='18' x2='48' y2='42' stroke='%2300aaff' stroke-width='1' opacity='0.8'/%3E%3Cline x1='14' y1='38' x2='48' y2='42' stroke='%2300aaff' stroke-width='1' opacity='0.8'/%3E%3Cline x1='32' y1='12' x2='44' y2='18' stroke='%2300aaff' stroke-width='1' opacity='0.8'/%3E%3Cline x1='32' y1='12' x2='20' y2='20' stroke='%2300aaff' stroke-width='1' opacity='0.8'/%3E%3C/svg%3E">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../static/styles.css">
+  <title>Evolução da Internet — World Wide Web</title>
 </head>
 <body>
 
-    <canvas id="matrix"></canvas>
-    <canvas id="particles-canvas"></canvas>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="01main.html">Início</a></li>
+        <li class="dropdown">
+          <a href="#">Linha do Tempo ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="02arpanet.html">1969 — ARPANET</a></li>
+            <li><a href="11email.html">1971 — Primeiro E-mail</a></li>
+            <li><a href="03tcpip.html">1983 — TCP/IP</a></li>
+            <li><a href="04www.html">1991 — World Wide Web</a></li>
+            <li><a href="05navegadores.html">1993 — Navegadores</a></li>
+            <li><a href="12google.html">1998 — Google & Busca</a></li>
+            <li><a href="06web20.html">2004 — Web 2.0</a></li>
+            <li><a href="07eramobile.html">2007 — Era Mobile</a></li>
+            <li><a href="08web3.0.html">2020 — Web 3.0</a></li>
+            <li><a href="09IA.html">2023+ — Inteligência Artificial</a></li>
+            <li><a href="10rate.html">Velocidade da Internet</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+  </header>
 
-    <header class="cabecalho">
-        <ul class="cabecalho_conteudo">
-            <li class="cabecalho_conteudo_item"><a href="01main.html">Início</a></li>
-            <li class="cabecalho_conteudo_item cabecalho_dropdown">
-                <a href="#">Linha do Tempo ▾</a>
-                <ul class="dropdown__menu">
-                    <li><a href="02arpanet.html">1969 — ARPANET</a></li>
-                    <li><a href="11email.html">1971 — Primeiro E-mail</a></li>
-                    <li><a href="03tcpip.html">1983 — TCP/IP</a></li>
-                    <li><a href="04www.html">1991 — World Wide Web</a></li>
-                    <li><a href="05navegadores.html">1993 — Era dos Navegadores</a></li>
-                    <li><a href="12google.html">1998 — Google & Busca</a></li>
-                    <li><a href="06web20.html">2004 — Web 2.0</a></li>
-                    <li><a href="07eramobile.html">2007 — Era Mobile</a></li>
-                    <li><a href="08web3.0.html">2020 — Web 3.0</a></li>
-                    <li><a href="09IA.html">2023+ — Inteligência Artificial</a></li>
-                    <li><a href="10rate.html">Avalie Meu Site!</a></li>
-                </ul>
-            </li>
-        </ul>
-    </header>
+  <main>
+    <section>
+      <h1>World Wide Web — A Revolução Visual</h1>
+      <p><em>"1991 · Tim Berners-Lee criou o primeiro site e mudou o mundo para sempre"</em></p>
+      <p>Em 1991, Tim Berners-Lee, um cientista do CERN, publicou o primeiro site da história: info.cern.ch. Era uma página simples de texto explicando o que era a "World Wide Web" e como usar navegadores e servidores. Naquele momento, a internet ganhou uma face — e o mundo nunca mais seria o mesmo.</p>
+    </section>
 
-    <div class="timeline-horizontal-wrapper">
-        <div class="timeline-horizontal" id="timelineHorizontal">
-            <a href="02arpanet.html" class="th-node" data-era="0" data-year="1969" data-name="ARPANET">
-                <span class="th-node-dot"></span>
-                <span class="th-node-year">1969</span>
-                <span class="th-node-name">ARPANET</span>
-            </a>
-            <a href="11email.html" class="th-node" data-era="1" data-year="1971" data-name="E-mail">
-                <span class="th-node-dot"></span>
-                <span class="th-node-year">1971</span>
-                <span class="th-node-name">E-mail</span>
-            </a>
-            <a href="03tcpip.html" class="th-node" data-era="2" data-year="1983" data-name="TCP/IP">
-                <span class="th-node-dot"></span>
-                <span class="th-node-year">1983</span>
-                <span class="th-node-name">TCP/IP</span>
-            </a>
-            <a href="04www.html" class="th-node" data-era="3" data-year="1991" data-name="WWW">
-                <span class="th-node-dot"></span>
-                <span class="th-node-year">1991</span>
-                <span class="th-node-name">WWW</span>
-            </a>
-            <a href="05navegadores.html" class="th-node" data-era="4" data-year="1993" data-name="Navegadores">
-                <span class="th-node-dot"></span>
-                <span class="th-node-year">1993</span>
-                <span class="th-node-name">Navegadores</span>
-            </a>
-            <a href="12google.html" class="th-node" data-era="5" data-year="1998" data-name="Google">
-                <span class="th-node-dot"></span>
-                <span class="th-node-year">1998</span>
-                <span class="th-node-name">Google</span>
-            </a>
-            <a href="06web20.html" class="th-node" data-era="6" data-year="2004" data-name="Web 2.0">
-                <span class="th-node-dot"></span>
-                <span class="th-node-year">2004</span>
-                <span class="th-node-name">Web 2.0</span>
-            </a>
-            <a href="07eramobile.html" class="th-node" data-era="7" data-year="2007" data-name="Mobile">
-                <span class="th-node-dot"></span>
-                <span class="th-node-year">2007</span>
-                <span class="th-node-name">Mobile</span>
-            </a>
-            <a href="08web3.0.html" class="th-node" data-era="8" data-year="2020" data-name="Web 3.0">
-                <span class="th-node-dot"></span>
-                <span class="th-node-year">2020</span>
-                <span class="th-node-name">Web 3.0</span>
-            </a>
-            <a href="09IA.html" class="th-node" data-era="9" data-year="2023" data-name="IA">
-                <span class="th-node-dot"></span>
-                <span class="th-node-year">2023</span>
-                <span class="th-node-name">IA</span>
-            </a>
+    <section>
+      <h2>O Primeiro Site da História</h2>
+      <p>O primeiro site do mundo era uma página de texto simples, com links para documentação técnica, listas de servidores e ajuda. Abaixo, uma reprodução visual do info.cern.ch:</p>
+      <div class="old-browser-replica">
+        <div class="bar">
+          <span class="btn close"></span>
+          <span class="btn min"></span>
+          <span class="btn max"></span>
+          <span class="addr">http://info.cern.ch</span>
         </div>
-        <div class="th-progress" id="thProgress"></div>
-    </div>
-
-    <main class="conteudo">
-
-        <div class="conteudo__container__secao1">
-            <h1 class="conteudo__titulo">World Wide Web — A Revolução Visual</h1>
-            <h3 class="conteudo__subtitulo"><i>"1991 · Tim Berners-Lee criou o primeiro site e mudou o mundo para sempre"</i></h3>
-            <p class="conteudo__paragrafo">Em 1991, Tim Berners-Lee, um cientista do CERN, publicou o primeiro site da história: info.cern.ch. Era uma página simples de texto explicando o que era a "World Wide Web" e como usar navegadores e servidores. Naquele momento, a internet ganhou uma face — e o mundo nunca mais seria o mesmo.</p>
+        <div class="body">
+          <h1>World Wide Web</h1>
+          <p>The WorldWideWeb (W3) is a wide-area hypermedia information retrieval initiative aiming to give universal access to a large universe of documents.</p>
+          <p>Everything there is online about W3 is linked directly or indirectly to this document, including an executive summary of the project, Mailing lists, Policy, November's W3 news, Frequently Asked Questions.</p>
+          <h2>What's out there?</h2>
+          <p>Pointers to the world's online information, subjects, W3 servers, etc.</p>
+          <h2>Help</h2>
+          <p>on the browser you are using</p>
+          <h2>Software Products</h2>
+          <p>A list of W3 project components and their current state.</p>
+          <h2>Technical</h2>
+          <p>Details of protocols, formats, program internals, etc.</p>
+          <h2>Bibliography</h2>
+          <p>Paper documentation on W3 and references.</p>
+          <h2>People</h2>
+          <p>A list of some people involved in the project.</p>
+          <h2>History</h2>
+          <p>A summary of the history of the project.</p>
         </div>
+      </div>
+    </section>
 
-        <div class="conteudo__container__secao4">
-            <h2 class="conteudo__titulo">🕸️ O Primeiro Site da História</h2>
-            <p style="color:rgba(255,255,255,0.75);text-align:center;">Réplica visual do info.cern.ch — o primeiro site do mundo (1991)</p>
-            <div class="old-browser">
-                <div class="old-browser-bar">
-                    <span class="old-browser-btn close"></span>
-                    <span class="old-browser-btn min"></span>
-                    <span class="old-browser-btn max"></span>
-                    <span class="old-browser-addr">http://info.cern.ch</span>
-                </div>
-                <div class="old-browser-body">
-                    <h1>World Wide Web</h1>
-                    <p>The WorldWideWeb (W3) is a wide-area <a href="#">hypermedia</a> information retrieval initiative aiming to give universal access to a large universe of documents.</p>
-                    <p>Everything there is online about W3 is linked directly or indirectly to this document, including an <a href="#">executive summary</a> of the project, <a href="#">Mailing lists</a>, <a href="#">Policy</a>, November's <a href="#">W3 news</a>, <a href="#">Frequently Asked Questions</a>.</p>
-                    <h2>What's out there?</h2>
-                    <p>Pointers to the world's online information, <a href="#">subjects</a>, <a href="#">W3 servers</a>, etc.</p>
-                    <h2>Help</h2>
-                    <p>on the browser you are using</p>
-                    <h2>Software Products</h2>
-                    <p>A list of W3 project components and their current state. (e.g. <a href="#">Line Mode</a>, X11 <a href="#">Viola</a>, <a href="#">NeXTStep</a>, <a href="#">Servers</a>, <a href="#">Tools</a>, <a href="#">Mail robot</a>, <a href="#">Library</a>)</p>
-                    <h2>Technical</h2>
-                    <p>Details of protocols, formats, program internals, etc.</p>
-                    <h2>Bibliography</h2>
-                    <p>Paper documentation on W3 and references.</p>
-                    <h2>People</h2>
-                    <p>A list of some people involved in the project.</p>
-                    <h2>History</h2>
-                    <p>A summary of the history of the project.</p>
-                    <h2>How can I help?</h2>
-                    <p>If you would like to support the web...</p>
-                    <h2>Getting code</h2>
-                    <p>Getting the code by <a href="#">anonymous FTP</a>, etc.</p>
-                </div>
-            </div>
-        </div>
+    <aside>
+      <h3>Sobre o CERN</h3>
+      <ul>
+        <li>O CERN fica na fronteira França-Suíça, perto de Genebra</li>
+        <li>Tim Berners-Lee era consultor de software no CERN</li>
+        <li>O primeiro site (info.cern.ch) ainda está online</li>
+        <li>Berners-Lee recusou patentear a web para mantê-la gratuita</li>
+      </ul>
+    </aside>
 
-        <div class="conteudo__container__secao4">
-            <h2 class="conteudo__titulo">✏️ Editor HTML ao Vivo</h2>
-            <p style="color:rgba(255,255,255,0.75);text-align:center;">Digite HTML no painel esquerdo e veja o resultado à direita em tempo real</p>
-            <div class="html-editor">
-                <div class="html-editor-pane">
-                    <span class="html-editor-pane-label">HTML</span>
-                    <textarea id="htmlInput" class="html-editor-textarea" spellcheck="false"><h1>Olá, Mundo!</h1>
-<p>Este é meu primeiro <strong>HTML</strong>.</p>
-<ul>
-  <li>Item 1</li>
-  <li>Item 2</li>
-</ul></textarea>
-                </div>
-                <div class="html-editor-pane">
-                    <span class="html-editor-pane-label">Resultado</span>
-                    <div id="htmlPreview" class="html-editor-preview"></div>
-                </div>
-            </div>
-        </div>
+    <section>
+      <h2>O Legado da Web</h2>
+      <p>Tim Berners-Lee poderia ter patenteado a web e se tornado o homem mais rico do planeta. Em vez disso, ele a entregou gratuitamente à humanidade, sem royalties nem licenças. Seu ato de generosidade é a razão pela qual você está lendo esta página hoje.</p>
+      <p>Em 2019, ele lançou o "Contract for the Web", um plano global para garantir que a web permaneça livre, aberta e acessível a todos.</p>
+    </section>
+  </main>
 
-        <div class="conteudo__container__secao4">
-            <h2 class="conteudo__titulo">O Legado da Web</h2>
-            <p class="conteudo__paragrafo">Tim Berners-Lee poderia ter patenteado a web e se tornado o homem mais rico do planeta. Em vez disso, ele a entregou gratuitamente à humanidade, sem royalties nem licenças. Seu ato de generosidade é a razão pela qual você está lendo esta página hoje.</p>
-        </div>
-
-    </main>
-
-    <footer>
-        <strong>Copyright &copy; 2026 - Criado por Alexandre e André.</strong>
-    </footer>
-
-    <script>
-
-        const canvas = document.getElementById('matrix');
-        const ctx = canvas.getContext('2d');
-        canvas.width = window.innerWidth;
-        canvas.height = window.innerHeight;
-        const fontSize = 14;
-        const columns = Math.floor(canvas.width / fontSize);
-        const drops = Array(columns).fill(1);
-        function draw() {
-            ctx.fillStyle = 'rgba(0, 0, 0, 0.05)';
-            ctx.fillRect(0, 0, canvas.width, canvas.height);
-            drops.forEach((y, i) => {
-                const char = Math.random() > 0.5 ? '1' : '0';
-                const x = i * fontSize;
-                ctx.fillStyle = Math.random() > 0.95 ? '#ffffff' : '#00aaff';
-                ctx.font = fontSize + 'px monospace';
-                ctx.fillText(char, x, y * fontSize);
-                if (y * fontSize > canvas.height && Math.random() > 0.975) { drops[i] = 0; }
-                drops[i]++;
-            });
-        }
-        setInterval(draw, 40);
-        window.addEventListener('resize', () => { canvas.width = window.innerWidth; canvas.height = window.innerHeight; });
-
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach((entry, i) => {
-                if (entry.isIntersecting) { setTimeout(() => { entry.target.classList.add('visivel'); }, i * 150); observer.unobserve(entry.target); }
-            });
-        }, { threshold: 0.2 });
-        document.querySelectorAll('.timeline__item').forEach(item => { observer.observe(item); });
-
-        // ── Live HTML Editor ──
-        const htmlInput = document.getElementById('htmlInput');
-        const htmlPreview = document.getElementById('htmlPreview');
-
-        function updatePreview() {
-            htmlPreview.innerHTML = htmlInput.value;
-        }
-
-        htmlInput.addEventListener('input', updatePreview);
-        updatePreview();
-
-        // ── TIMELINE HORIZONTAL — SCROLL PROGRESSIVO ──
-        const thNodes = document.querySelectorAll('.th-node');
-        const timelineItems = document.querySelectorAll('.timeline__item');
-        const progressBar = document.getElementById('thProgress');
-
-        function updateHorizontalTimeline() {
-            let maxVisible = -1;
-            timelineItems.forEach((item, i) => {
-                const rect = item.getBoundingClientRect();
-                const threshold = window.innerHeight * 0.75;
-                if (rect.top < threshold) {
-                    maxVisible = i;
-                }
-            });
-
-            thNodes.forEach((node, i) => {
-                node.classList.toggle('active', i <= maxVisible);
-            });
-
-            const total = thNodes.length;
-            const pct = total > 1 ? ((maxVisible + 1) / total) * 100 : 0;
-            progressBar.style.width = Math.min(100, Math.max(0, pct)) + '%';
-        }
-
-        window.addEventListener('scroll', updateHorizontalTimeline);
-        window.addEventListener('resize', updateHorizontalTimeline);
-        updateHorizontalTimeline();
-    </script>
+  <footer>
+    <p><strong>Copyright &copy; 2026 — Criado por Alexandre e André.</strong></p>
+  </footer>
 
 </body>
 </html>
